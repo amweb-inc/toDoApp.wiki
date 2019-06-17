@@ -6,6 +6,6 @@
 - No save feature yet!
 - Custom colors coming soon!
 
-**Update 1.1**  👍 
+**Update 1.1 6/17/2019**  👍 
 
 - Overall style changes to make reading easier on the eyes 👀 .
